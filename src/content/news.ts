@@ -1,0 +1,122 @@
+import type { NewsSeed } from "./types";
+
+/** Eski sitedeki 3 haber (tarihler eski görsel dosya zaman damgalarından: Ekim 2018). */
+export const NEWS: NewsSeed[] = [
+  {
+    key: "carcass-saw-6-production",
+    cover: "/media/news/karkas-6-cover.jpg",
+    publishedAt: "2018-10-31T09:00:00.000Z",
+    i18n: {
+      en: {
+        slug: "carcass-splitting-saw-6-0-slim-line-production-started",
+        title: "Carcass Splitting Saw 6.0 Slim Line Enters Production",
+        excerpt: "Design work on the new 6.0 Slim Line model of our carcass splitting saw for slaughterhouse lines has begun.",
+        body: "Design work on the new 6.0 Slim Line model of the carcass splitting saw used on slaughterhouse lines has begun.\n\nThe Prosaw 6.0 Slim Line splits cattle carcasses into two halves. It features a dedicated water spray system, a double-trigger system and a cover sensor that allows the blade to run only during cutting, together with a stainless body and a compact waterproof motor.\n\nRated capacity is 180 head per hour with a 3 hp (2500 W) motor and a 3200 mm blade.",
+        seoTitle: "Carcass Splitting Saw 6.0 Slim Line Production Started | General Testere",
+        seoDescription: "General Testere has started work on the Prosaw 6.0 Slim Line carcass splitting saw: 180 head/hour, water spray, double trigger and cover sensor.",
+      },
+      tr: {
+        slug: "karkas-bolme-testeresi-6-0-slim-line-uretimine-baslandi",
+        title: "Karkas Bölme Testeresi 6.0 Slim Line Üretimine Başlandı",
+        excerpt: "Mezbaha sistemlerinde kullanılan Karkas Bölme Testeresi 6.0 yeni model tasarımı başlamıştır.",
+        body: "Mezbaha sistemlerinde kullanılan Karkas Bölme Testeresi 6.0 Slim Line yeni model tasarımı başlamıştır.\n\nProsaw 6.0 Slim Line, büyükbaş karkasını ortadan ikiye böler. Özel su püskürtme sistemi, çift tetik sistemi ve yalnızca kesim esnasında çalışmaya izin veren kapak sensörünün yanında komple paslanmaz gövde ve su geçirmez kompakt motora sahiptir.\n\n3 hp (2500 W) motor ve 3200 mm bıçakla kapasite saatte 180 baştır.",
+        seoTitle: "Karkas Bölme Testeresi 6.0 Slim Line Üretimine Başlandı | General Testere",
+        seoDescription: "General Testere, Prosaw 6.0 Slim Line karkas bölme testeresi çalışmasına başladı: saatte 180 baş, su püskürtme, çift tetik ve kapak sensörü.",
+      },
+      ru: {
+        slug: "nachato-proizvodstvo-pily-6-0-slim-line",
+        title: "Начато производство пилы для туш 6.0 Slim Line",
+        excerpt: "Начата разработка новой модели 6.0 Slim Line пилы для распиловки туш для линий убоя.",
+        body: "Начата разработка новой модели 6.0 Slim Line пилы для распиловки туш, применяемой на линиях убоя.\n\nProsaw 6.0 Slim Line распиливает туши КРС на две полутуши. Пила оснащена специальной системой подачи воды, двойным курком и датчиком крышки, позволяющим полотну работать только во время реза, а также корпусом из нержавеющей стали и компактным влагозащищённым двигателем.\n\nПроизводительность — 180 голов в час при двигателе 3 л.с. (2500 Вт) и полотне 3200 мм.",
+        seoTitle: "Начато производство пилы 6.0 Slim Line | General Testere",
+        seoDescription: "General Testere начала работу над пилой для распиловки туш Prosaw 6.0 Slim Line: 180 голов/час, подача воды, двойной курок и датчик крышки.",
+      },
+      ar: {
+        slug: "carcass-splitting-saw-6-0-slim-line-production-started",
+        title: "بدء إنتاج منشار شطر الذبائح 6.0 Slim Line",
+        excerpt: "بدأت أعمال تصميم الطراز الجديد 6.0 Slim Line من منشار شطر الذبائح المستخدم في خطوط المسالخ.",
+        body: "بدأت أعمال تصميم الطراز الجديد 6.0 Slim Line من منشار شطر الذبائح المستخدم في خطوط المسالخ.\n\nيشطر Prosaw 6.0 Slim Line ذبائح الأبقار إلى نصفين، ويتميز بنظام رش ماء مخصص وزناد مزدوج وحساس للغطاء يسمح بتشغيل الشفرة أثناء القطع فقط، إلى جانب هيكل من الفولاذ المقاوم للصدأ ومحرك مدمج مقاوم للماء.\n\nتبلغ الطاقة الإنتاجية 180 رأساً في الساعة بمحرك 3 حصان (2500 واط) وشفرة 3200 مم.",
+        seoTitle: "بدء إنتاج منشار شطر الذبائح 6.0 Slim Line | General Testere",
+        seoDescription: "بدأت General Testere العمل على منشار شطر الذبائح Prosaw 6.0 Slim Line: 180 رأساً/ساعة، رش ماء، زناد مزدوج وحساس للغطاء.",
+      },
+    },
+  },
+  {
+    key: "stunner-production",
+    cover: "/media/news/sersemletme.jpg",
+    publishedAt: "2018-10-04T09:00:00.000Z",
+    i18n: {
+      en: {
+        slug: "stunning-equipment-production-started",
+        title: "Stunning Equipment Production Started Under Our Brand",
+        excerpt: "The stunning equipment (stunner) used in slaughterhouse systems has entered production under our brand.",
+        body: "The stunning equipment (stunner) used in slaughterhouse systems has entered production under the General brand.\n\nThe Stunner 1.0 is pneumatic stunning equipment used on cattle before slaughter so that the animal is not exposed to stress. It works at an adjustable 8 bar pressure, weighs 18 kg and is used with balancer support.",
+        seoTitle: "Stunning Equipment Production Started | General Testere",
+        seoDescription: "General Testere has started producing the Stunner 1.0 pneumatic cattle stunning equipment under its own brand: adjustable 8 bar, 18 kg.",
+      },
+      tr: {
+        slug: "sersemletme-ekipmani-uretimine-baslandi",
+        title: "Sersemletme Ekipmanı Üretimine Başlandı",
+        excerpt: "Mezbaha sistemlerinde kullanılan sersemletme ekipmanı (tabancası) markamız altında üretime başlamıştır.",
+        body: "Mezbaha sistemlerinde kullanılan sersemletme ekipmanı (tabancası) General markası altında üretime başlamıştır.\n\nStunner 1.0, kesim öncesinde büyükbaş hayvanların strese girmemesi için kullanılan pnömatik sersemletme ekipmanıdır. Ayarlanabilir 8 bar basınçla çalışır, 18 kg ağırlığındadır ve balanser desteğiyle kullanılır.",
+        seoTitle: "Sersemletme Ekipmanı Üretimine Başlandı | General Testere",
+        seoDescription: "General Testere, Stunner 1.0 pnömatik büyükbaş sersemletme ekipmanını kendi markasıyla üretmeye başladı: ayarlanabilir 8 bar, 18 kg.",
+      },
+      ru: {
+        slug: "nachato-proizvodstvo-oglushitelya",
+        title: "Начато производство оборудования для оглушения под нашей маркой",
+        excerpt: "Оборудование для оглушения, применяемое на бойнях, запущено в производство под нашей маркой.",
+        body: "Оборудование для оглушения (оглушитель), применяемое на бойнях, запущено в производство под маркой General.\n\nStunner 1.0 — пневматическое оборудование для оглушения КРС перед убоем, чтобы животное не испытывало стресс. Работает при регулируемом давлении 8 бар, весит 18 кг и используется с балансиром.",
+        seoTitle: "Начато производство оглушителя | General Testere",
+        seoDescription: "General Testere начала выпуск пневматического оглушителя КРС Stunner 1.0 под собственной маркой: регулируемое давление 8 бар, 18 кг.",
+      },
+      ar: {
+        slug: "stunning-equipment-production-started",
+        title: "بدء إنتاج معدات الصعق تحت علامتنا التجارية",
+        excerpt: "دخلت معدات الصعق المستخدمة في أنظمة المسالخ مرحلة الإنتاج تحت علامتنا التجارية.",
+        body: "دخلت معدات الصعق المستخدمة في أنظمة المسالخ مرحلة الإنتاج تحت علامة General التجارية.\n\nStunner 1.0 معدات صعق هوائية تُستخدم مع الأبقار قبل الذبح حتى لا يتعرض الحيوان للإجهاد. تعمل بضغط 8 بار قابل للضبط، وتزن 18 كغ وتُستخدم بدعم موازن.",
+        seoTitle: "بدء إنتاج معدات الصعق | General Testere",
+        seoDescription: "بدأت General Testere إنتاج جهاز الصعق الهوائي للأبقار Stunner 1.0 تحت علامتها التجارية: ضغط 8 بار قابل للضبط، 18 كغ.",
+      },
+    },
+  },
+  {
+    key: "new-products",
+    cover: "/media/news/yeni-urunler.jpg",
+    publishedAt: "2018-10-03T09:00:00.000Z",
+    i18n: {
+      en: {
+        slug: "explore-our-new-products",
+        title: "Explore Our New Products",
+        excerpt: "You can now explore our new products in more detail.",
+        body: "You can now explore our new products in more detail.\n\nThe General range covers the main manual cutting stations of a cattle slaughter line: pneumatic stunning equipment, a hydraulic horn cutter, a hydraulic leg cutter, a brisket saw, the carcass splitting saw and a quartering cutter. Each product page lists technical specifications and recommended accessories.",
+        seoTitle: "Explore Our New Products | General Testere",
+        seoDescription: "Explore the General slaughterhouse equipment range: stunner, horn cutter, leg cutter, brisket saw, carcass splitting saw and quartering cutter.",
+      },
+      tr: {
+        slug: "yeni-urunlerimizi-inceleyin",
+        title: "Yeni Ürünlerimizi İnceleyin",
+        excerpt: "Yeni ürünlerimizi artık daha ayrıntılı inceleyebilirsiniz.",
+        body: "Yeni ürünlerimizi artık daha ayrıntılı inceleyebilirsiniz.\n\nGeneral ürün gamı, büyükbaş kesim hattının temel el aleti istasyonlarını kapsar: pnömatik sersemletme ekipmanı, hidrolik boynuz kesme makası, hidrolik ayak kesme makası, döş açma testeresi, karkas bölme testeresi ve çeyrekleme makası. Her ürün sayfasında teknik özellikler ve önerilen aksesuarlar yer alır.",
+        seoTitle: "Yeni Ürünlerimizi İnceleyin | General Testere",
+        seoDescription: "General mezbaha ekipmanlarını inceleyin: sersemletme ekipmanı, boynuz ve ayak kesme makası, döş açma ve karkas bölme testeresi, çeyrekleme makası.",
+      },
+      ru: {
+        slug: "nashi-novye-produkty",
+        title: "Познакомьтесь с нашими новыми продуктами",
+        excerpt: "Теперь вы можете подробнее ознакомиться с нашими новыми продуктами.",
+        body: "Теперь вы можете подробнее ознакомиться с нашими новыми продуктами.\n\nЛинейка General охватывает основные ручные посты линии убоя КРС: пневматический оглушитель, гидравлические ножницы для рогов, гидравлические ножницы для ног, пилу для грудины, пилу для распиловки туш и инструмент для четвертования. На странице каждого продукта приведены технические характеристики и рекомендуемые аксессуары.",
+        seoTitle: "Наши новые продукты | General Testere",
+        seoDescription: "Оборудование General для боен: оглушитель, ножницы для рогов и ног, пила для грудины, пила для туш и инструмент для четвертования.",
+      },
+      ar: {
+        slug: "explore-our-new-products",
+        title: "تعرّف على منتجاتنا الجديدة",
+        excerpt: "يمكنكم الآن الاطلاع على منتجاتنا الجديدة بمزيد من التفصيل.",
+        body: "يمكنكم الآن الاطلاع على منتجاتنا الجديدة بمزيد من التفصيل.\n\nتغطي مجموعة General محطات القطع اليدوية الرئيسية في خط ذبح الأبقار: جهاز الصعق الهوائي، ومقص القرون الهيدروليكي، ومقص الأرجل الهيدروليكي، ومنشار فتح الصدر، ومنشار شطر الذبائح، وأداة التقطيع إلى أرباع. تتضمن صفحة كل منتج المواصفات الفنية والملحقات الموصى بها.",
+        seoTitle: "منتجاتنا الجديدة | General Testere",
+        seoDescription: "تعرّف على معدات General للمسالخ: جهاز الصعق، مقص القرون والأرجل، منشار الصدر، منشار شطر الذبائح وأداة التقطيع إلى أرباع.",
+      },
+    },
+  },
+];

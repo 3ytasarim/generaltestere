@@ -1,0 +1,152 @@
+// General Testere — veri modeli
+// Dil içerikleri *Translation tablolarında, locale: "en" | "tr" | "ru" | "ar".
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum AdminRole {
+  EDITOR
+  ADMIN
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         AdminRole @default(ADMIN)
+  active       Boolean   @default(true)
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  sessions     Session[]
+}
+
+model Session {
+  id          String    @id @default(cuid())
+  tokenHash   String    @unique
+  adminUserId String
+  adminUser   AdminUser @relation(fields: [adminUserId], references: [id], onDelete: Cascade)
+  expiresAt   DateTime
+  createdAt   DateTime  @default(now())
+
+  @@index([adminUserId])
+}
+
+model Product {
+  id           String               @id @default(cuid())
+  key          String               @unique // sabit iç anahtar (ör. carcass-splitting-saw)
+  modelCode    String // ör. "Prosaw 6.0"
+  drive        String // electric | hydraulic | pneumatic
+  sortOrder    Int                  @default(0)
+  published    Boolean              @default(true)
+  featured     Boolean              @default(true)
+  cover        String // /media/products/...
+  gallery      Json                 @default("[]") // string[]
+  specs        Json                 @default("[]") // SpecGroup[]
+  accessories  Json                 @default("[]") // Accessory[]
+  lineStep     Int? // kesim hattındaki sıra (süreç bölümü)
+  updatedAt    DateTime             @updatedAt
+  createdAt    DateTime             @default(now())
+  translations ProductTranslation[]
+}
+
+model ProductTranslation {
+  id             String  @id @default(cuid())
+  productId      String
+  product        Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  locale         String
+  slug           String
+  name           String
+  tagline        String
+  summary        String
+  description    String
+  features       Json    @default("[]") // string[]
+  faq            Json    @default("[]") // {q,a}[]
+  imageAlt       String
+  seoTitle       String
+  seoDescription String
+
+  @@unique([productId, locale])
+  @@unique([locale, slug])
+}
+
+model NewsPost {
+  id           String            @id @default(cuid())
+  key          String            @unique
+  cover        String
+  published    Boolean           @default(true)
+  publishedAt  DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  translations NewsTranslation[]
+}
+
+model NewsTranslation {
+  id             String   @id @default(cuid())
+  postId         String
+  post           NewsPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  locale         String
+  slug           String
+  title          String
+  excerpt        String
+  body           String // düz metin, paragraflar boş satırla ayrılır
+  seoTitle       String
+  seoDescription String
+
+  @@unique([postId, locale])
+  @@unique([locale, slug])
+}
+
+model Reference {
+  id        String   @id @default(cuid())
+  name      String
+  city      String?
+  country   String   @default("TR") // ISO-2
+  kind      String   @default("company") // municipal | company | public
+  sortOrder Int      @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+enum InquiryType {
+  CONTACT
+  QUOTE
+}
+
+enum InquiryStatus {
+  NEW
+  IN_PROGRESS
+  DONE
+  SPAM
+}
+
+model Inquiry {
+  id        String        @id @default(cuid())
+  type      InquiryType
+  status    InquiryStatus @default(NEW)
+  name      String
+  email     String
+  phone     String?
+  company   String?
+  country   String?
+  product   String?
+  quantity  String?
+  message   String
+  locale    String
+  sourceUrl String?
+  ipHash    String?
+  note      String?
+  createdAt DateTime      @default(now())
+
+  @@index([status, createdAt])
+}
+
+model SiteSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
