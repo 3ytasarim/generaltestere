@@ -1,6 +1,6 @@
 import "server-only";
 import { href } from "@/lib/i18n/config";
-import { getDictionary } from "@/lib/i18n/dictionaries";
+import { getContactDictionary } from "@/lib/i18n/contact";
 import { getNews, getProducts, getReferences } from "@/lib/data";
 import { getSettings } from "@/lib/settings";
 import { abs } from "@/lib/seo";
@@ -8,7 +8,7 @@ import { abs } from "@/lib/seo";
 /** llms.txt (özet) ve llms-full.txt (tam teknik içerik) — AI asistanları için düz metin. */
 export async function buildLlms(full: boolean) {
   const [products, news, refs, s] = await Promise.all([getProducts("en"), getNews("en"), getReferences(), getSettings()]);
-  const d = getDictionary("en");
+  const d = getContactDictionary("en", s);
   const L: string[] = [];
   L.push("# General Testere");
   L.push("");

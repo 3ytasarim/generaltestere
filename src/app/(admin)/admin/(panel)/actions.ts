@@ -224,6 +224,13 @@ export async function saveSettings(_: ActionState, form: FormData): Promise<Acti
   await requireAdmin();
   const email = str(form, "email");
   if (email && !z.string().email().safeParse(email).success) return { error: "E-posta geçersiz." };
+  const phoneLabels = { phoneOffice: "Ana telefon", phoneFactory: "Fabrika telefonu", phoneProduction: "Üretim telefonu", whatsapp: "WhatsApp numarası" } as const;
+  for (const [k, label] of Object.entries(phoneLabels)) {
+    const v = str(form, k);
+    if (v && (!/^\+?[\d\s()-]+$/.test(v) || v.replace(/\D/g, "").length < 10 || v.replace(/\D/g, "").length > 15)) {
+      return { error: `${label} geçersiz: yalnızca rakam, boşluk ve başta + kullanın (ör. +90 262 502 18 94).` };
+    }
+  }
   const gtm = str(form, "gtmId");
   if (gtm && !/^GTM-[A-Z0-9]{4,10}$/.test(gtm)) return { error: "GTM kimliği GTM-XXXXXXX biçiminde olmalı." };
   await prisma.$transaction(
